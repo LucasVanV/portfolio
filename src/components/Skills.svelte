@@ -9,24 +9,24 @@
     }
 </script>
 
-<section class="space-y-8 animate-fade-in">
+<section class="space-y-6 animate-fade-in">
     <div>
-        <h2 class="text-4xl font-bold text-white mb-4">Compétences</h2>
-        <p class="text-slate-400">
+        <h2 class="text-3xl font-bold text-white mb-2">Compétences</h2>
+        <p class="text-slate-400 text-sm">
             Mes compétences en développement logiciel, systèmes et embarqué.
         </p>
     </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+    <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
         {#each skills as skillGroup (skillGroup.category)}
             <div
-                class="bg-secondary rounded-lg p-6 border border-slate-700 hover:border-accent transition-colors"
+                class="bg-secondary rounded-lg p-4 border border-slate-700 hover:border-accent transition-colors"
             >
-                <h3 class="text-xl font-semibold text-accent mb-4">
+                <h3 class="text-lg font-semibold text-accent mb-3">
                     {skillGroup.category}
                 </h3>
 
-                <div class="flex flex-col gap-2">
+                <div class="flex flex-col gap-1.5">
                     {#each skillGroup.items as skill (skill.label)}
                         <div class="skill-item">
                             <span class="skill-label">{skill.label}</span>

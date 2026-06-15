@@ -13,7 +13,7 @@ export const skills = [
             category: "Back-end",
             items: [
                 { label: "Node.js", level: 3 },
-                { label: "Express", level: 2 },
+                { label: "Electron", level: 2 },
                 { label: "PHP", level: 3 },
                 { label: "Spring Boot", level: 3 },
                 { label: "Quarkus", level: 3 },
