@@ -22,7 +22,7 @@
             <div
                 class="project-card bg-secondary rounded-lg border border-slate-700 hover:border-accent transition-all duration-300 hover:shadow-lg overflow-hidden"
             >
-                <div class="grid md:grid-cols-[1.4fr_1fr] items-stretch h-full">
+                <div class="grid md:grid-cols-[1.4fr_1fr] items-stretch md:h-[280px]">
                     <!-- CONTENU -->
                     <div class="p-6 flex flex-col justify-between h-full">
                         <div>
@@ -71,9 +71,11 @@
                         <img
                             src={project.image}
                             alt={project.title}
-                            class="project-image w-full h-full object-cover"
+                            class={`project-image w-full h-full ${
+                                project.imageFit === "contain" ? "project-image-contain object-contain" : "object-cover"
+                            }`}
                             loading="lazy"
-                        />
+                        />            
                     </div>
                 </div>
             </div>
@@ -99,8 +101,9 @@
 
     .image-wrapper {
         position: relative;
-        min-height: 260px;
+        height: 100%;
         overflow: hidden;
+        background: #0f172a;
     }
 
     .project-image {
@@ -112,6 +115,15 @@
             transform 0.5s ease,
             filter 0.5s ease;
         filter: brightness(0.72);
+    }
+
+    .project-image-contain {
+        transform: scale(0.85);
+        object-position: center;
+    }
+
+    .project-card:hover .project-image-contain {
+        transform: scale(0.9);
     }
 
     .project-card:hover .project-image {

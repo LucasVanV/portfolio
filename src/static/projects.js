@@ -40,13 +40,23 @@ export const personalProjects = [
             status: "MVP",
         },
         {
-            title: "Portfolio",
+            title: "Iridium Racing Team",
             description:
-                "Un portfolio construit avec Svelte et Tailwind CSS, optimisé pour GitHub Pages.",
-            tags: ["Svelte", "Vite", "Tailwind CSS", "Responsive"],
-            link: "https://github.com/LucasVanV/portfolio",
+                "Site vitrine d’une structure de simracing, conçu pour présenter l’identité de l’équipe, ses disciplines, ses membres et rediriger les visiteurs vers la communauté Discord.",
+            tags: ["SvelteKit", "Tailwind CSS", "UI/UX", "Responsive Design"],
+            link: "https://iridium-racing-team.com",
             year: 2026,
-            image: `${import.meta.env.BASE_URL}/images/portfolio.jpg`,
-            status: "Terminé",
+            image: `${import.meta.env.BASE_URL}/images/iridiumRacing.png`,
+            status: "En ligne",
         },
+        {
+            title: "LiveryForge",
+            description:
+                "LiveryForge est un éditeur web freemium pour créer, prévisualiser et exporter des livrées simracing en 3D, compatible avec plusieurs plateformes comme Assetto Corsa, iRacing ou rFactor.",
+            tags: ["SvelteKit", "Tailwind CSS", "3D", "SaaS"],
+            link: "#",
+            year: 2026,
+            image: `${import.meta.env.BASE_URL}/images/simracing.webp`,
+            status: "En cours",
+        }
     ];
