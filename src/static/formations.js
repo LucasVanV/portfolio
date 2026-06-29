@@ -1,5 +1,12 @@
 const ynovProject = [
     {
+        name: "TireTrack",
+        description:
+            "Proof of concept d’une application web de suivi et d’analyse des trains de pneus, imaginée dans le cadre d’un projet de rétro-ingénierie et de réemploi du FACOM SCANDIAG® pour accompagner les écuries automobiles dans la traçabilité, l’historique d’usure et l’aide à la décision.",
+        tags: ["SvelteKit", "Tailwind CSS", "GitHub Pages", "IoT"],
+        link: "https://lucasvanv.github.io/TireTrack/",
+    },
+    {
         name: "Dataterra",
         description:
             "Application web de visualisation de données communales issues de l’INSEE, conçue pour accompagner les élus municipaux dans l’analyse et la compréhension de leur territoire.",
