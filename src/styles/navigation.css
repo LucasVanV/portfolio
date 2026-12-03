@@ -1,0 +1,40 @@
+.book-controls {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  margin-top: 27px;
+  color: var(--nav-ink);
+  gap: 12px;
+}
+
+.nav-button {
+  color: var(--nav-button-ink);
+  background: #ffffff08;
+  border: 1px solid var(--nav-line);
+  padding: 10px 15px;
+  font-size: 12px;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.nav-button:not(:disabled):hover {
+  background: var(--nav-hover);
+}
+
+.page-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.page-controls.end {
+  justify-content: flex-end;
+}
+
+.center-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  justify-content: center;
+}

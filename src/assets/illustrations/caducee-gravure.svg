@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 220" role="img" aria-labelledby="title">
+  <title id="title">Caducée médical — gravure ancienne</title>
+  <defs>
+    <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <path d="M0 0V4" stroke="#802E28" stroke-width=".85"/>
+    </pattern>
+    <pattern id="cross" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path d="M-1 1L4 6M2 -1L7 4M-1 4L4 -1M2 6L7 1" stroke="#802E28" stroke-width=".55" opacity=".8"/>
+    </pattern>
+    <mask id="staff-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="180" height="220">
+      <rect width="180" height="220" fill="white"/>
+      <path d="M110 72C103 80 72 87 60 100M114 126C106 136 77 142 69 152M107 174C102 181 92 185 88 190" fill="none" stroke="black" stroke-width="18" stroke-linecap="round"/>
+    </mask>
+    <mask id="snake-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="180" height="220">
+      <rect width="180" height="220" fill="white"/>
+      <path d="M90 53V64M90 105V116M90 155V166" stroke="black" stroke-width="14"/>
+    </mask>
+  </defs>
+  <g stroke="#802E28" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Rod, with turned finials and engraved shaft. -->
+    <g mask="url(#staff-cut)">
+      <path d="M85 28H95L94 195Q94 204 90 207Q86 204 86 195Z" fill="url(#hatch)" stroke-width="1.7"/>
+      <path d="M88 34L89 196M92 34L92 197" fill="none" stroke-width=".7"/>
+      <ellipse cx="90" cy="19" rx="8" ry="10" fill="url(#cross)" stroke-width="1.7"/>
+      <path d="M83 25H97L98 30H82Z" fill="url(#hatch)" stroke-width="1.4"/>
+      <path d="M85 12Q90 8 94 13" fill="none" stroke-width=".8"/>
+    </g>
+    <!-- Single serpent, tapering toward the foot of the staff. -->
+    <g mask="url(#snake-cut)">
+      <path d="M76 37C56 42 57 57 75 63C88 68 115 64 116 76C118 87 86 92 69 101C51 111 58 124 78 128C91 132 115 128 115 140C115 150 88 153 76 161C64 170 73 179 89 179C102 179 111 181 106 188C101 195 91 196 89 202C89 194 96 188 101 185C94 185 79 188 69 180C55 169 64 156 78 149C88 144 106 140 106 138C99 135 75 140 61 131C42 119 46 102 63 92C80 82 106 77 106 75C97 74 75 78 61 68C43 56 48 36 66 29Z" fill="url(#hatch)" stroke-width="1.9"/>
+      <path d="M61 49C54 61 72 70 88 70M53 109C48 120 62 130 77 132M68 165C63 176 77 184 90 182" fill="none" stroke-width=".8"/>
+      <path d="M66 31C70 25 79 24 88 28L101 33Q104 36 99 39L85 42Q78 47 70 42L64 38Z" fill="url(#cross)" stroke-width="1.7"/>
+      <path d="M81 31L85 33M85 38Q94 36 100 36M102 36L110 35M110 35L114 32M110 35L114 38" fill="none" stroke-width=".9"/>
+      <circle cx="84" cy="32" r="1.5" fill="#802E28" stroke="none"/>
+    </g>
+    <!-- Fine engraved ground lines, without a paper background. -->
+    <g fill="none" stroke-width=".8" opacity=".65">
+      <path d="M65 211H115M76 215H104M82 218H98"/>
+    </g>
+  </g>
+</svg>
