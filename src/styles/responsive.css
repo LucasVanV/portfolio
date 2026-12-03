@@ -1,0 +1,239 @@
+@media (max-width: 850px) {
+  .shell {
+    padding: 0 22px 25px;
+  }
+  .cover-scene {
+    gap: 26px;
+  }
+  .stage {
+    min-height: 0;
+  }
+  /* Pas assez de place pour un livre à la page : les pages grandissent et le document défile. */
+  .book {
+    height: auto;
+  }
+  .spread {
+    flex: none;
+    container-type: normal;
+  }
+  .page-body {
+    overflow: visible;
+  }
+  .page-content:has(.big-art),
+  .page-content:has(.feature-art) {
+    height: auto;
+  }
+  .page {
+    padding: 22px 23px 32px;
+  }
+  .cover {
+    padding: 16px 16px 17px 22px;
+  }
+  .cover-inner {
+    padding: 12px 12px 10px;
+  }
+  .cover-bottom {
+    font-size: 8px;
+  }
+  .book-controls {
+    grid-template-columns: 1fr;
+    row-gap: 12px;
+    justify-items: center;
+  }
+  .page-controls {
+    grid-row: 1;
+    justify-content: center;
+  }
+  .center-controls {
+    grid-row: 2;
+    flex-wrap: wrap;
+  }
+  .page-controls.end {
+    grid-row: 3;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .shell {
+    padding: 0 16px 20px;
+  }
+  .cover-scene {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .cover {
+    order: -1;
+    width: min(90%, 395px);
+    height: auto;
+    transform: rotate(-1.5deg);
+    aspect-ratio: 0.81;
+  }
+  .cover-name {
+    font-size: clamp(31px, 10.5vw, 53px);
+  }
+  .cover-title {
+    font-size: clamp(22px, 6.6vw, 32px);
+  }
+  .cover-year {
+    font-size: 38px;
+  }
+  .intro {
+    padding: 10px 7px;
+    text-align: center;
+  }
+  .intro h1 {
+    font-size: 34px;
+    margin: 10px 0;
+  }
+  .intro p,
+  .intro .rule {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .book {
+    height: auto;
+  }
+  .spread {
+    flex: none;
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+  .spread:after {
+    display: none;
+  }
+  .page {
+    padding: 23px 22px 25px;
+    min-height: 0;
+  }
+  .page.left {
+    border-radius: 4px 4px 0 0;
+    border-bottom: 4px double var(--line);
+  }
+  .page.right {
+    border-radius: 0 0 4px 4px;
+  }
+  .page h2 {
+    font-size: 34px;
+  }
+  .book-controls {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .page-controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+  }
+  .center-controls {
+    grid-row: 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    width: 100%;
+  }
+  .center-controls .nav-button {
+    font-size: 11px;
+    padding: 12px 8px;
+  }
+  .nav-button {
+    padding: 10px 8px;
+    font-size: 10px;
+  }
+  .feature-art {
+    height: 145px;
+  }
+  .cover-inner {
+    padding: 9px 10px 8px;
+  }
+  .cover .engraving {
+    height: 24%;
+    min-height: 60px;
+  }
+  .cover .flourish {
+    height: 20px;
+  }
+  .cover-bottom {
+    font-size: 7px;
+    letter-spacing: 0.045em;
+    padding: 4px 1px;
+  }
+  .cover-year {
+    font-size: 32px;
+  }
+  .cover-amp {
+    font-size: 10px;
+    margin-top: 3px;
+  }
+  .cover-top {
+    font-size: 9px;
+  }
+  .cover-sub {
+    font-size: 9px;
+  }
+  .cover-name {
+    font-size: clamp(28px, 9vw, 48px);
+  }
+  .page.blank {
+    display: none;
+  }
+  .page.chapter-opening {
+    border-radius: 4px;
+    min-height: 340px;
+  }
+  .page-body {
+    overflow: visible;
+  }
+  .footer {
+    gap: 12px;
+    font-size: 9px;
+  }
+}
+
+@media (min-width: 851px) and (max-width: 1000px) {
+  .page h2 {
+    font-size: clamp(22px, 5.6cqh, 34px);
+  }
+  .project-list-item {
+    padding: 2px 0;
+  }
+  .project-list-item p {
+    line-height: 1.28;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  body {
+    background: white;
+  }
+  .shell {
+    padding: 0;
+  }
+  .book-controls,
+  .footer {
+    display: none;
+  }
+  .spread,
+  .cover {
+    box-shadow: none;
+  }
+  .book::before {
+    display: none;
+  }
+  .spread {
+    display: block;
+  }
+  .page {
+    break-inside: avoid;
+  }
+}

@@ -1,0 +1,231 @@
+.cover-scene {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 0.74fr) minmax(0, 1.26fr);
+  gap: 65px;
+  align-items: center;
+  max-width: 1040px;
+  margin: auto;
+}
+
+.intro {
+  color: var(--stage-ink);
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  font-weight: bold;
+}
+
+.intro h1 {
+  font-size: clamp(35px, 4vw, 55px);
+  line-height: 1.04;
+  font-weight: normal;
+  margin: 18px 0 20px;
+  letter-spacing: -0.03em;
+}
+
+.intro p {
+  font-size: 17px;
+  line-height: 1.65;
+  color: #d4c3a6;
+  max-width: 330px;
+}
+
+.intro .rule {
+  height: 1px;
+  background: #a98d655e;
+  margin: 27px 0 19px;
+  max-width: 310px;
+}
+
+.intro small {
+  color: #bfae90;
+  line-height: 1.5;
+  display: block;
+  font-size: 12px;
+}
+
+.primary {
+  background: #8c352c;
+  color: #fff0d0;
+  border: 1px solid #c08058;
+  box-shadow:
+    inset 0 0 0 3px #8c352c,
+    inset 0 0 0 4px #d5a47770;
+  padding: 15px 25px;
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.13em;
+  display: inline-flex;
+  gap: 18px;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.primary:hover {
+  background: #a14435;
+}
+
+.cover {
+  position: relative;
+  display: block;
+  width: calc(var(--cover-height) * 0.8);
+  height: var(--cover-height);
+  max-width: 100%;
+  margin: auto;
+  aspect-ratio: 0.8;
+  background: linear-gradient(
+    90deg,
+    #351a14 0,
+    #7a3028 2%,
+    #9f4133 5%,
+    #8d332b 8%,
+    #8c352c 96%,
+    #62271e
+  );
+  box-shadow:
+    7px 8px 0 -2px #ddccaa,
+    12px 12px 0 -4px #9d825f,
+    17px 17px 0 -5px #d0b894,
+    25px 28px 33px #080604bb,
+    -6px 6px 14px #0005;
+  border: 1px solid #a3543c;
+  padding: 22px 23px 24px 31px;
+  transform: rotate(-2.2deg);
+  transition: transform 0.35s ease;
+  isolation: isolate;
+  text-align: center;
+  color: var(--ink);
+}
+
+.cover:hover {
+  transform: rotate(0) translateY(-4px);
+}
+
+.cover:before,
+.page:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 5;
+  opacity: 0.22;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.72' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23734a29' filter='url(%23n)' d='M0 0h180v180H0z' opacity='.55'/%3E%3C/svg%3E");
+  mix-blend-mode: multiply;
+}
+
+.cover-inner {
+  position: relative;
+  height: 100%;
+  border: 5px double #6b432c;
+  background: radial-gradient(ellipse at center, #fbefd0 10%, #e0c79b 100%);
+  box-shadow:
+    0 0 0 3px #c5a674,
+    inset 0 0 0 5px #e8d3ad,
+    inset 0 0 0 6px #9e7750;
+  padding: 16px 16px 13px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  overflow: hidden;
+}
+
+.cover-top {
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  font-size: clamp(9px, 1vw, 12px);
+  font-weight: bold;
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+  padding: 4px 12px;
+}
+
+.flourish {
+  width: 100%;
+  height: 28px;
+  color: #78573a;
+  display: block;
+  flex-shrink: 0;
+}
+
+.cover-name {
+  color: var(--red);
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: clamp(28px, 4.7vw, 65px);
+  line-height: 0.91;
+  text-transform: uppercase;
+  letter-spacing: -0.075em;
+  text-shadow:
+    1px 1px #f4e3ba,
+    2px 2px #8c4434;
+  margin: 0;
+  transform: scaleX(0.96);
+}
+
+.cover-name span {
+  display: block;
+  font-size: 0.73em;
+  letter-spacing: -0.055em;
+  margin-top: 6px;
+  white-space: nowrap;
+}
+
+.cover-amp {
+  font-size: 12px;
+  font-style: italic;
+  letter-spacing: 0.13em;
+  color: #66492f;
+  margin: 6px 0 0;
+}
+
+.cover-title {
+  font-size: clamp(20px, 3vw, 39px);
+  line-height: 0.95;
+  text-transform: uppercase;
+  font-weight: bold;
+  letter-spacing: 0.025em;
+  margin: 4px 0;
+  color: #3e3022;
+}
+
+.cover-sub {
+  font-size: clamp(9px, 1vw, 12px);
+  font-weight: bold;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  max-width: 90%;
+  line-height: 1.4;
+}
+
+.engraving {
+  height: 30%;
+  min-height: 90px;
+  max-width: 100%;
+  width: 100%;
+  color: var(--engraving-ink);
+}
+
+.cover-year {
+  font-size: clamp(25px, 3.8vw, 48px);
+  font-weight: bold;
+  color: var(--red);
+  letter-spacing: 0.06em;
+  line-height: 1;
+}
+
+.cover-bottom {
+  font-size: 10px;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  border-top: 3px double #846443;
+  border-bottom: 3px double #846443;
+  padding: 6px 2px;
+  width: 95%;
+  font-weight: bold;
+}

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 245" role="img" aria-labelledby="title">
+<title id="title">Train régional TER, illustration en gravure ancienne</title>
+<defs>
+  <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0V4" stroke="#802E28" stroke-width=".8" opacity=".65"/></pattern>
+  <pattern id="dense" width="2.8" height="2.8" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)"><path d="M0 0V2.8" stroke="#802E28" stroke-width="1" opacity=".85"/></pattern>
+  <clipPath id="body"><path d="M34 144Q25 124 35 99L48 74Q57 54 81 49L420 30Q438 30 447 41L459 58V132L117 190Q93 202 63 187L41 174Q31 163 34 144Z"/></clipPath>
+</defs>
+<g stroke="#802E28" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Rails and engraved ground -->
+  <g stroke-width="1.05" opacity=".65"><path d="M12 222 458 146M35 236 470 154M18 219 458 143M40 232 470 151"/>
+  <path d="m45 218 22 8m12-15 22 7m13-13 22 7m16-13 20 7m18-14 19 7m20-14 19 6m20-13 18 6m22-13 17 6m23-13 15 5m23-12 15 4m24-11 13 4"/>
+  <path d="m56 238 41-7m-24 10 54-10m23-1 48-9m-19 9 54-10m-5-3 40-7m15-3 57-10m15-5 47-8m-8 9 34-6"/></g>
+  <!-- Wheels and bogies -->
+  <g stroke-width="1.8" fill="url(#dense)"><path d="m117 173 68-11v20l-68 12zM251 147l57-9v18l-57 10zM385 124l49-8v13l-49 10z"/>
+  <ellipse cx="127" cy="188" rx="8" ry="13" transform="rotate(13 127 188)"/><ellipse cx="172" cy="180" rx="8" ry="13" transform="rotate(13 172 180)"/><ellipse cx="261" cy="161" rx="7" ry="11" transform="rotate(13 261 161)"/><ellipse cx="298" cy="155" rx="7" ry="11" transform="rotate(13 298 155)"/><ellipse cx="394" cy="136" rx="6" ry="9"/><ellipse cx="426" cy="130" rx="6" ry="9"/></g>
+  <g stroke-width="1.2"><path d="m127 178-2 19m47-27-2 19m91-27-2 15m39-20-2 14"/></g>
+  <!-- Rounded cab, low-floor regional train body -->
+  <path d="M34 144Q25 124 35 99L48 74Q57 54 81 49L420 30Q438 30 447 41L459 58V132L117 190Q93 202 63 187L41 174Q31 163 34 144Z" stroke-width="2.5"/>
+  <g clip-path="url(#body)">
+    <path d="M81 49 420 30Q438 30 447 41L459 58 112 78Q98 52 81 49Z" fill="url(#hatch)" stroke-width="1.5"/>
+    <path d="M110 158 459 107V132L117 190Q93 202 63 187L41 174Q31 163 34 144L54 159Q81 175 110 158Z" fill="url(#hatch)" stroke-width="1.5"/>
+    <path d="M112 173 459 119M112 178 459 124" stroke-width=".8"/>
+    <path d="M112 79 459 58M116 85 459 64" stroke-width="1"/>
+    <!-- Front windshield -->
+    <path d="M49 83Q59 65 78 65Q94 65 105 85L112 113Q88 134 50 118L39 109Z" fill="url(#dense)" stroke-width="2.4"/>
+    <path d="M48 104Q65 112 91 103L99 89M75 69 67 119" stroke-width="1.3"/>
+    <path d="M52 89 60 77M55 94 69 77M86 81 94 96" stroke-width=".65" opacity=".7"/>
+    <!-- Side doors and passenger glazing -->
+    <g transform="matrix(1 -.13 0 1 0 0)">
+      <g stroke-width="1.6" fill="url(#dense)">
+        <rect x="120" y="102" width="23" height="31" rx="3"/>
+        <rect x="179" y="102" width="35" height="31" rx="3"/>
+        <rect x="220" y="102" width="35" height="31" rx="3"/>
+        <rect x="261" y="102" width="30" height="31" rx="3"/>
+        <rect x="330" y="102" width="33" height="31" rx="3"/>
+        <rect x="369" y="102" width="32" height="31" rx="3"/>
+        <rect x="407" y="102" width="28" height="31" rx="3"/>
+      </g>
+      <g stroke-width="1.6"><rect x="149" y="97" width="25" height="80" rx="3"/><rect x="299" y="97" width="25" height="80" rx="3"/><path d="M161.5 98v79M311.5 98v79"/>
+      <g fill="url(#dense)"><rect x="152" y="104" width="7" height="29" rx="1"/><rect x="164" y="104" width="7" height="29" rx="1"/><rect x="302" y="104" width="7" height="29" rx="1"/><rect x="314" y="104" width="7" height="29" rx="1"/></g></g>
+      <path d="M118 140H458M118 145H458" stroke-width="1.1"/>
+      <path d="M201 154h23m-23 4h23m-23 4h23M377 154h21m-21 4h21" stroke-width=".9"/>
+      <text x="240" y="164" fill="#802E28" stroke="none" font-family="Georgia,serif" font-weight="bold" font-size="14" font-style="italic">TER</text>
+      <path d="M294 98v78M439 97v79" stroke-width=".8"/>
+    </g>
+    <!-- Cab lower panels and headlights -->
+    <path d="M35 124Q66 145 110 122M35 132Q68 153 112 131M40 167Q70 184 104 172" stroke-width="1.3"/>
+    <ellipse cx="43" cy="144" rx="5" ry="8" transform="rotate(-24 43 144)" stroke-width="2"/>
+    <ellipse cx="94" cy="150" rx="7" ry="5" transform="rotate(-18 94 150)" stroke-width="2"/>
+    <path d="M49 162Q69 174 88 168L86 178Q69 185 52 176Z" fill="url(#dense)" stroke-width="1.3"/>
+  </g>
+  <path d="M81 49Q100 53 109 78Q123 113 115 148L117 190M420 30 447 41" stroke-width="1.4"/>
+  <!-- Roof equipment -->
+  <path d="m186 43 6-7 54-3 10 6m80-5 5-6 44-3 11 5" fill="url(#hatch)" stroke-width="1.1"/>
+  <path d="m59 61 11-7 17 0m-34 7 12-9" stroke-width=".85"/>
+</g>
+</svg>

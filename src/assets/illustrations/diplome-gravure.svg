@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 245" role="img" aria-labelledby="title">
+  <title id="title">Diplôme en parchemin, gravure ancienne</title>
+  <defs>
+    <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <path d="M0 0V5" stroke="#802E28" stroke-width="0.85" opacity=".65"/>
+    </pattern>
+    <pattern id="cross" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+      <path d="M0 0V5" stroke="#802E28" stroke-width="0.7" opacity=".45"/>
+    </pattern>
+    <path id="seal" d="M245 151q5-6 10-1q7-3 10 4q8 0 8 8q6 5 1 11q3 7-5 10q-2 8-10 6q-6 5-12-1q-8 2-10-6q-7-3-4-10q-5-7 2-12q0-8 10-9Z"/>
+  </defs>
+  <g stroke="#802E28" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Cast shadow, engraved rather than filled -->
+    <g stroke-width=".65" opacity=".48">
+      <path d="M40 204q54 13 114 7m-105-2 87 5m-61 5 117 0m-96 5 74 1m-20-20 66 5m-25 8 43-2m26-9 58-7m-49 14 34-4"/>
+    </g>
+    <!-- Rolled upper edge -->
+    <path d="M69 56Q61 37 81 27Q96 19 123 26L292 40Q312 43 312 57Q312 71 298 77L279 76L100 61Z" stroke-width="2.3"/>
+    <path d="M69 56Q61 37 81 27Q96 19 123 26L292 40Q312 43 312 57Q312 71 298 77L279 76L100 61Z" fill="url(#hatch)" stroke="none" opacity=".62"/>
+    <path d="M96 35 289 49Q303 50 302 59Q302 66 292 68L102 52" stroke-width="1.1"/>
+    <path d="M81 27Q103 22 107 40Q110 54 100 61Q91 67 82 59Q72 50 79 42Q85 35 93 41Q99 47 93 53" stroke-width="1.8"/>
+    <!-- Main sheet -->
+    <path d="M104 60Q102 75 94 98L66 169Q58 187 42 192Q48 207 68 206L249 215Q268 214 274 198L307 104Q316 84 298 77Z" stroke-width="2.1"/>
+    <path d="M104 60 298 77Q311 81 308 96L301 111Q302 94 291 91L111 74Z" fill="url(#hatch)" stroke="none" opacity=".68"/>
+    <path d="M102 70Q99 85 91 106L65 171Q61 184 48 192L68 194Q77 188 83 170L109 101Q116 82 116 73Z" fill="url(#hatch)" stroke="none" opacity=".6"/>
+    <path d="M119 84 287 98 258 184 89 175Z" stroke-width=".9"/>
+    <path d="M123 90 279 103 254 178 97 170Z" stroke-width=".65"/>
+    <!-- Flourish and handwritten lines -->
+    <g transform="matrix(1 .082 -.32 1 140 104)">
+      <path d="M0 8h29q10 0 13-7q3 7 13 7h30M35 8l7 5 7-5-7-5Z" stroke-width="1.05"/>
+      <path d="M-7 24H95M1 30H87" stroke-width="2.1"/>
+      <path d="M-12 44q13-3 25 0t25 0t25 0t25 0M-12 52q18-3 34 0t30 0t35 0M-12 60H66" stroke-width=".9"/>
+      <path d="M-10 77q13-12 12-1t13-2q3-4 3 2t15-5m-42 10h49" stroke-width="1.2"/>
+    </g>
+    <!-- Bottom scroll -->
+    <path d="M42 192Q35 179 46 171Q55 164 67 169M42 192Q46 202 57 202Q69 202 70 192Q69 183 59 183Q52 184 52 190Q53 194 59 192" stroke-width="1.65"/>
+    <path d="M70 192 251 202Q262 202 267 194L274 198Q268 214 249 215L68 206Q79 200 70 192Z" fill="url(#hatch)" stroke-width="1.1"/>
+    <path d="M87 201 239 210" stroke-width=".75"/>
+    <!-- Ribbon tails and wax seal -->
+    <path d="M248 175 226 218 244 211 248 229 263 186M259 182 276 225 282 208 299 214 275 174" fill="url(#hatch)" stroke-width="1.7"/>
+    <path d="m246 191-11 20m28-19 13 21m3-25 11 18" stroke-width=".8"/>
+    <use href="#seal" fill="url(#hatch)" stroke-width="2"/>
+    <use href="#seal" fill="url(#cross)" stroke="none"/>
+    <circle cx="255" cy="170" r="13.5" stroke-width="1.3"/>
+    <circle cx="255" cy="170" r="10.8" stroke-width=".65"/>
+    <path d="m255 161 2.4 5.9 6.4.4-4.9 4.1 1.6 6.2-5.5-3.4-5.5 3.4 1.6-6.2-4.9-4.1 6.4-.4Z" stroke-width="1.15"/>
+  </g>
+</svg>
